@@ -1,0 +1,11 @@
+.venv/
+yolov5/
+__pycache__/
+*.pyc
+
+*.pt
+
+*.jpg
+*.jpeg
+*.png
+*.mp4
